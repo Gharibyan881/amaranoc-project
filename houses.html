@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="hy">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+  <title>Amaranoc About</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <link rel="preconnect" href="https://amaranoc.am/_next/image?url=%2Fimages%2Fabout-us%2Ffirst_image.jpg&w=1920&q=75">
+  <link href="https://amaranoc.am/_next/image?url=%2Fimages%2Fabout-us%2Ffirst_image.jpg&w=1920&q=75"
+    rel="stylesheet">
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:'Montserrat', sans-serif;
+    }
+
+  </style>
+
+</head>
+
+<body class="bg-[#f5f5f5]">
+
+  <!-- HERO -->
+
+  <section class="relative w-full h-screen overflow-hidden">
+
+    <img
+      src="https://amaranoc.am/_next/image?url=%2Fimages%2Fabout-us%2Ffirst_image.jpg&w=1920&q=75"
+      class="w-full h-full object-cover"
+    >
+
+    <!-- OVERLAY -->
+
+    <div class="absolute inset-0 bg-black/25"></div>
+
+    <!-- NAVBAR -->
+
+    <nav class="absolute top-0 left-0 w-full z-50">
+
+      <div class="max-w-[1600px] mx-auto px-10 py-8 flex items-center justify-between text-white">
+
+        <!-- LOGO -->
+
+        <h1 class="text-[42px] font-semibold tracking-[6px]">
+          AMARANOC
+        </h1>
+
+        <!-- MENU -->
+
+        <div class="flex items-center gap-14 text-[20px] font-medium">
+
+          <a href="file:///C:/Users/User/Desktop/React%E2%80%A4js/routing/project/index.html#">
+            Գլխավոր
+          </a>
+
+          <a href="file:///C:/Users/User/Desktop/React%E2%80%A4js/routing/project/about.html#">
+            Զեղչեր
+          </a>
+
+          <a href="file:///C:/Users/User/Desktop/React%E2%80%A4js/routing/project/contact.html">
+            Ծառայություններ
+          </a>
+
+          <a href="file:///C:/Users/User/Desktop/React%E2%80%A4js/routing/project/houses.html#" class="border-b-2 border-orange-400 pb-2">
+            Մեր մասին
+          </a>
+
+        </div>
+
+        <!-- SEARCH -->
+
+        <div>
+
+          <input
+            type="text"
+            placeholder="Որոնում"
+            class="bg-white/10 border border-white/40 text-white placeholder:text-white px-6 py-3 rounded-full outline-none w-[240px]"
+          >
+
+        </div>
+
+      </div>
+
+    </nav>
+
+  </section>
+
+  <!-- ABOUT -->
+
+  <section class="py-24">
+
+    <div class="max-w-[1600px] mx-auto px-10 grid grid-cols-2 gap-10 items-center">
+
+      <!-- IMAGE -->
+
+      <div>
+
+        <img
+          src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?q=80&w=2070&auto=format&fit=crop"
+          class="w-full h-[760px] object-cover rounded-[35px]"
+        >
+
+      </div>
+
+      <!-- TEXT -->
+
+      <div class="bg-[#f2f2f2] rounded-[35px] p-20 shadow-sm">
+
+        <!-- TITLE -->
+
+        <div class="flex items-center gap-8 mb-12">
+
+          <div class="flex-1 h-[2px] bg-gray-300"></div>
+
+          <h2 class="text-[72px] font-extrabold text-[#111827]">
+            Մեր պատմությունը
+
+
+          </h2>
+
+          <div class="flex-1 h-[2px] bg-gray-300"></div>
+
+        </div>
+
+        <!-- TEXT -->
+
+        <p class="text-[31px] leading-[55px] text-[#111827]">
+
+Amaranoc.am - ը հիմնադրվել է 2023 թվականի հուլիսի 1-ին և հենց այդ օրվանից սկսած մինչ օրս մենք չենք դադարում զարմացնել մեր հաճախորդներին և գոհացնել մեր գործընկերներին; Մենք հպարտ ենք, որ այս նախագիծը մեր ողջ թիմի համատեղ ջանքերի արդյունքն է և հանդիսանում է Hasce.am անշարժ գույքի ընկերության ամենակարևոր մաս: Յուրաքանչյուր քայլ ամրապնդել է մեր հիմնադիր սկզբունքները և առաջ է մղել մեզ ձեռք բերել անուն, որին վստահում են բոլորը. Եվ եթե դուք այստեղ եք, հավատացած եղեք, որ ամեն ինչ դեռ առջևում է.
+
+        </p>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- REVIEWS -->
+
+  <section class="pb-24">
+
+    <div class="max-w-[1600px] mx-auto px-10">
+
+      <!-- TITLE -->
+
+      <div class="flex items-center gap-10 mb-20">
+
+        <div class="flex-1 h-[2px] bg-gray-300"></div>
+
+        <h2 class="text-[70px] font-extrabold text-[#111827]">
+          Կարծիքներ
+        </h2>
+
+        <div class="flex-1 h-[2px] bg-gray-300"></div>
+
+      </div>
+
+      <!-- CARDS -->
+
+      <div id="reviews"
+        class="grid grid-cols-4 gap-10">
+
+      </div>
+
+      <!-- BUTTONS -->
+
+      <div class="flex items-center justify-center gap-8 mt-20">
+
+        <button
+          class="bg-orange-400 hover:bg-orange-500 duration-300 text-white px-10 py-5 rounded-full text-[24px] font-medium">
+
+          Թողնել կարծիք
+
+        </button>
+
+        <button
+          class="text-[24px] font-medium text-[#111827]">
+
+          Տեսնել բոլորը
+
+        </button>
+
+      </div>
+
+    </div>
+
+  </section>
+   <section
+    class="w-full min-h-screen bg-cover bg-center flex justify-center items-center px-5"
+    style="background-image:url('https://images.unsplash.com/photo-1448375240586-882707db888b?q=80&w=1974&auto=format&fit=crop')"
+  >
+
+    <div class="w-[80%] bg-black/40 backdrop-blur-md rounded-[30px] p-16 text-center text-white">
+
+      <h1 class="text-[55px] font-bold mb-8">
+        Տեղադրել հայտարարություն
+      </h1>
+
+      <div class="flex gap-5 justify-center flex-wrap">
+
+        <input
+          type="text"
+          placeholder="Անուն Ազգանուն"
+          class="w-[250px] h-[60px] rounded-xl bg-transparent border border-white/50 pl-5 outline-none"
+        >
+
+        <input
+          type="text"
+          placeholder="Հեռախոսահամար"
+          class="w-[250px] h-[60px] rounded-xl bg-transparent border border-white/50 pl-5 outline-none"
+        >
+
+        <button class="w-[180px] h-[60px] rounded-xl bg-orange-400 text-white text-[18px]">
+          Որոնել
+        </button>
+
+      </div>
+
+    </div>
+
+  </section>
+<footer class="w-full bg-[#020B1D] text-white relative overflow-hidden pt-20 ">
+  <div class="max-w-[1400px] mx-auto px-10 text-center relative z-10">
+
+    <h2 class="text-[65px] font-bold mb-16 tracking-wide">
+      ԿՈՆՏԱԿՏՆԵՐ
+    </h2>
+    <div class="flex justify-between items-center flex-wrap gap-10 mb-16 text-[20px] font-semibold">
+
+      <div class="flex items-center gap-3">
+        <span>📞</span>
+        <p>041-611-611/044-611-611</p>
+      </div>
+
+      <div class="flex items-center gap-3">
+        <span>✉️</span>
+        <p>AMARANOC.INFO@GMAIL.COM</p>
+      </div>
+
+      <div class="flex items-center gap-3">
+        <span>📷</span>
+        <p>AMARANOC.AM</p>
+      </div>
+
+      <div class="flex items-center gap-3">
+        <span>📘</span>
+        <p>AMARANOC.AM</p>
+      </div>
+
+      <div class="flex items-center gap-3">
+        <span>📍</span>
+        <p>ԹՈՒՄԱՆՅԱՆ 5</p>
+      </div>
+
+    </div>
+    <a href="#" class="underline text-[22px] font-semibold">
+      Գաղտնիության քաղաքականություն
+    </a>
+    <div class="flex justify-center gap-5 mt-16 text-[24px] font-medium flex-wrap">
+
+      <p>Ամարանոց ՍՊԸ</p>
+      <span>|</span>
+
+      <p>Amaranoc LLC</p>
+      <span>|</span>
+
+      <p>Амараноц ООО</p>
+
+    </div>
+
+  </div>
+  <div class="fixed right-0 top-[50%] -translate-y-1/2 z-50">
+
+    <div class="bg-orange-400 rounded-l-2xl overflow-hidden">
+
+      <button class="w-[80px] h-[80px] flex justify-center items-center text-white text-[30px] border-b border-white/20">
+        📞
+      </button>
+
+      <button class="w-[80px] h-[80px] flex justify-center items-center text-white text-[30px]">
+        ✉️
+      </button>
+
+    </div>
+  </div>
+  <img
+    src="	https://amaranoc.am/_next/image?url=%2Fimages%2Ffooter%2Ffooter-background.png&w=1920&q=75"
+  />
+</footer>
+
+
+  <script src="houses.js"></script>
+
+</body>
+
+</html>
